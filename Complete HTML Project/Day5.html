@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Course Registration Form</title>
+    </head>
+    <body>
+        <h1>Course Registration Form</h1>
+    <form action="" >
+        <fieldset>
+            <legend>Personal Details</legend>
+        <table>
+            <tr>
+                <td><label for="First Name">First Name :</label></td>
+                <td><input type="text" name="First Name" id="First Name" placeholder="EX: Enter your Name" required></td>
+            </tr>
+            <tr>
+                <td><label for="Surname">Surname :</label></td>
+                <td><input type="text" name="Surname" id="Surname" placeholder="EX: Enter your Surname" optional></td>
+            </tr>
+            <tr>
+                <td><label for="Mobile Number">Mobile Number :</label></td>
+                <td><input type="tel" name="Mobile Number" id="Mobile Number" placeholder="Enter your contact number" required></td>
+            </tr>
+            <tr>
+                <td><label for="Email">Email :</label></td>
+                <td><input type="email" name="Email" id="Email" placeholder="Enter your mail ID" required></td>
+            </tr>
+            <tr>
+                <td><label for="Password">Password :</label></td>
+                <td><input name="Password" id="Password" type="password" placeholder="8 character" required></td>
+            </tr>
+            <tr>
+                <td><label for="Confirm Password">Confirm Password :</label></td>
+                <td><input type="password" name="Confirm Password" id="Confirm Password" placeholder="8 character" required></td>
+            </tr>
+            <tr>
+                <td><label for="DOB">DOB :</label></td>
+                <td><input type="date" name="DOB" id="DOB" required></td>
+            </tr>
+            <tr>
+                <td><label for="Age">Age :</label></td>
+                <td><input type="number" name="Age" id="Age" min="18" max="100" required placeholder="Enter your age"></td>
+            </tr>
+            <tr>
+                <td><label for="Gender">Gender :</label></td>
+                <td>
+                    <input type="radio" name="Gender" id="Gender" value="Male"   ><label for="Gender" id="Gender">Male</label>
+                    <input type="radio" name="Gender" id="Gender" value="Female" ><label for="Gender" id="Gender">Female</label>
+                    <input type="radio" name="Gender" id="Gender" value="Others" ><label for="Gender" id="Gender">Others</label>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="Select country">Select country :</label></td>
+                <td>
+                    <select name="Select country" id="Select country">
+                        <option value="India">INDIA</option>
+                        <option value="USA">USA</option>
+                        <option value="China">China</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="Upload Picture">Upload Picture :</label></td>
+                <td><input name="Upload Picture" id="Upload Picture" type="file"></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td>
+                    <button>Reset</button>
+                </td>
+            </tr>
+        </table>
+        </fieldset>
+    </form>
+    <br>
+    <br>
+    <form action="">
+        <fieldset>
+            <legend>Course Details</legend>
+        <table>
+            <tr>
+                <td>
+                    <label for="Course">Select Course :</label>
+                    <br>
+                    <select name="Course" id="Course">
+                        <option name="Course" id="Course" value="Java Full Stack">Java Full Stack</option>
+                        <option name="Course" id="Course" value="DSA">DSA</option>
+                        <option name="Course" id="Course" value="AI">AI</option>
+                        <option name="Course" id="Course" value="Data Science">Data Science</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="Deliver_mode">Deliver mode :</label>
+                    <input name="Deliver_mode" id="Deliver_mode" value="Online" type="radio">Online
+                    <input name="Deliver_mode" id="Deliver_mode" value="Offline" type="radio">Offline
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="Institute Name">INSTITUTE NAME :</label>
+                    <select name="Institute Name" id="Institute Name">
+                        <option value="TAP ACADEMY" pre-filled readonly >TAP ACADEMY</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="Choose your present Coding knowledge level">Choose your present coding knowledge :</label>
+                    <br>
+                    <input type="range">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="Comments">Comments</label>
+                    <br>
+                    <textarea name="Comments" id="Comments" placeholder="Enter Your valuable feedback ... " style="width: 300px; height: 200px;"></textarea>
+                </td>
+            </tr>
+        </table>
+        </fieldset>
+    </form>
+    <br>
+    <br>
+    <input type="submit">
+    </body>
+</html>
